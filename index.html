@@ -5,6 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Criativa Agência Digital | Decole seu negócio hoje!</title>
 <meta name="description" content="Criativa Agência Digital: tráfego pago, design, gestão de redes sociais, sites, vídeos, eventos, fotografia e serviços gráficos. Monte seu orçamento pelo WhatsApp.">
+<link rel="icon" type="image/svg+xml" href="logo.svg">
+<link rel="apple-touch-icon" href="logo.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -39,7 +41,9 @@ h2.title span{color:var(--red)}
 /* ---------- Header ---------- */
 header{position:fixed;inset:0 0 auto 0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid #eee}
 .nav{display:flex;align-items:center;justify-content:space-between;height:74px}
-.logo{display:flex;align-items:center;gap:6px;line-height:1}
+.logo{display:flex;align-items:center;gap:10px;line-height:1}
+.logo-img{width:46px;height:46px;border-radius:50%;box-shadow:0 0 0 2px var(--red)}
+footer .logo-img{box-shadow:none}
 .logo-mark{font-weight:900;font-size:1.9rem;letter-spacing:-.03em;color:var(--black)}
 .logo-mark b{color:var(--red)}
 .logo small{display:block;font-size:.55rem;letter-spacing:.35em;font-weight:600;color:var(--black);margin-top:3px}
@@ -193,6 +197,7 @@ footer p{font-size:.85rem}
 <header>
   <div class="container nav">
     <a href="#inicio" class="logo" aria-label="Criativa Agência Digital">
+      <img src="logo.svg" alt="" class="logo-img" width="46" height="46">
       <div>
         <div class="logo-mark">C<b>r</b>iativa</div>
         <small>AGÊNCIA DIGITAL</small>
@@ -228,13 +233,7 @@ footer p{font-size:.85rem}
       </div>
     </div>
     <div class="hero-card reveal">
-      <svg class="rocket" viewBox="0 0 64 64" fill="none">
-        <path d="M32 4c10 8 14 20 12 34H20C18 24 22 12 32 4z" fill="#fff"/>
-        <circle cx="32" cy="24" r="5" fill="#E30613"/>
-        <path d="M20 30l-8 10 8 2zM44 30l8 10-8 2z" fill="#fff" opacity=".85"/>
-        <path d="M26 42h12l-2 8h-8z" fill="#fff" opacity=".7"/>
-        <path d="M29 50h6l-3 10z" fill="#FFD24D"/>
-      </svg>
+      <img class="rocket" src="logo.svg" alt="Logo Criativa Agência">
       <h3>Sua marca pronta para decolar 🚀</h3>
       <p>Soluções completas para empresas que querem crescer.</p>
       <ul>
@@ -390,7 +389,7 @@ footer p{font-size:.85rem}
 
 <footer>
   <div class="container foot">
-    <div class="logo"><div><div class="logo-mark">C<b>r</b>iativa</div><small>AGÊNCIA DIGITAL</small></div></div>
+    <div class="logo"><img src="logo.svg" alt="" class="logo-img" width="46" height="46"><div><div class="logo-mark">C<b>r</b>iativa</div><small>AGÊNCIA DIGITAL</small></div></div>
     <p>© <span id="year"></span> Criativa Agência Digital. Todos os direitos reservados.</p>
   </div>
 </footer>
