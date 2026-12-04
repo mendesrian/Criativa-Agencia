@@ -1,0 +1,524 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Criativa Agência Digital | Decole seu negócio hoje!</title>
+<meta name="description" content="Criativa Agência Digital: tráfego pago, design, gestão de redes sociais, sites, vídeos, eventos, fotografia e serviços gráficos. Monte seu orçamento pelo WhatsApp.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+/* =========================================================
+   CONFIGURAÇÃO RÁPIDA — troque os dados abaixo no <script>
+   no final do arquivo (CONFIG).
+   ========================================================= */
+:root{
+  --red:#E30613; --red-dark:#B8000C; --black:#111; --gray:#f4f4f4;
+  --text:#222; --muted:#666; --radius:18px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Poppins',system-ui,sans-serif;color:var(--text);background:#fff;line-height:1.6;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img,svg{display:block}
+.container{width:min(1180px,92%);margin:0 auto}
+section{padding:90px 0}
+.tag{display:inline-block;background:rgba(227,6,19,.1);color:var(--red);font-weight:700;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;padding:6px 14px;border-radius:50px;margin-bottom:14px}
+h2.title{font-size:clamp(1.8rem,4vw,2.7rem);font-weight:800;line-height:1.15;margin-bottom:14px}
+h2.title span{color:var(--red)}
+.subtitle{color:var(--muted);max-width:620px}
+.center{text-align:center}.center .subtitle{margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;font-weight:700;padding:15px 28px;border-radius:50px;border:none;cursor:pointer;font-family:inherit;font-size:1rem;transition:.25s}
+.btn-red{background:var(--red);color:#fff;box-shadow:0 10px 25px rgba(227,6,19,.35)}
+.btn-red:hover{background:var(--red-dark);transform:translateY(-2px)}
+.btn-outline{border:2px solid #fff;color:#fff}
+.btn-outline:hover{background:#fff;color:var(--red)}
+.btn svg{width:20px;height:20px}
+
+/* ---------- Header ---------- */
+header{position:fixed;inset:0 0 auto 0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid #eee}
+.nav{display:flex;align-items:center;justify-content:space-between;height:74px}
+.logo{display:flex;align-items:center;gap:6px;line-height:1}
+.logo-mark{font-weight:900;font-size:1.9rem;letter-spacing:-.03em;color:var(--black)}
+.logo-mark b{color:var(--red)}
+.logo small{display:block;font-size:.55rem;letter-spacing:.35em;font-weight:600;color:var(--black);margin-top:3px}
+.nav ul{display:flex;gap:30px;list-style:none;font-weight:500;font-size:.95rem}
+.nav ul a:hover{color:var(--red)}
+.nav .btn{padding:11px 22px;font-size:.9rem}
+.menu-toggle{display:none;background:none;border:none;cursor:pointer}
+.menu-toggle span{display:block;width:26px;height:3px;background:var(--black);margin:5px 0;border-radius:3px}
+
+/* ---------- Hero ---------- */
+.hero{padding:150px 0 100px;background:radial-gradient(circle at 85% 20%,rgba(227,6,19,.12),transparent 45%),#fff;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;right:-180px;top:-160px;width:520px;height:520px;border:70px solid var(--red);border-radius:50%;opacity:.95;clip-path:polygon(0 50%,100% 50%,100% 100%,0 100%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:60px;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(2.3rem,5.5vw,4rem);font-weight:900;line-height:1.05;margin-bottom:22px}
+.hero h1 span{color:var(--red)}
+.hero p{font-size:1.12rem;color:var(--muted);margin-bottom:34px;max-width:540px}
+.hero-btns{display:flex;gap:14px;flex-wrap:wrap}
+.hero-btns .btn-outline{border-color:var(--black);color:var(--black)}
+.hero-btns .btn-outline:hover{background:var(--black);color:#fff}
+.hero-stats{display:flex;gap:40px;margin-top:46px}
+.hero-stats strong{display:block;font-size:1.9rem;font-weight:800;color:var(--red)}
+.hero-stats span{font-size:.85rem;color:var(--muted)}
+.hero-card{background:var(--red);color:#fff;border-radius:28px;padding:40px;position:relative;box-shadow:0 30px 60px rgba(227,6,19,.3)}
+.hero-card .rocket{width:90px;height:90px;margin-bottom:20px;animation:float 3s ease-in-out infinite}
+.hero-card p{color:rgba(255,255,255,.9);margin:0;font-size:1rem}
+.hero-card h3{font-size:1.6rem;font-weight:800;line-height:1.2;margin-bottom:12px}
+.hero-card ul{list-style:none;margin-top:18px}
+.hero-card li{padding:8px 0;border-bottom:1px solid rgba(255,255,255,.25);display:flex;gap:10px;align-items:center;font-weight:500}
+.hero-card li::before{content:"✓";font-weight:800}
+@keyframes float{50%{transform:translateY(-12px) rotate(4deg)}}
+
+/* ---------- Serviços ---------- */
+.services{background:var(--gray)}
+.svc-group{margin-top:50px}
+.svc-group h3{font-size:1.25rem;font-weight:800;margin-bottom:22px;display:flex;align-items:center;gap:12px}
+.svc-group h3::before{content:"";width:34px;height:4px;background:var(--red);border-radius:4px}
+.svc-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.svc{background:#fff;border-radius:var(--radius);padding:28px;transition:.3s;border:2px solid transparent}
+.svc:hover{transform:translateY(-6px);border-color:var(--red);box-shadow:0 18px 40px rgba(0,0,0,.08)}
+.svc .ico{width:56px;height:56px;border-radius:14px;background:var(--red);display:grid;place-items:center;margin-bottom:18px}
+.svc .ico svg{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.svc h4{font-size:1.1rem;font-weight:700;margin-bottom:6px}
+.svc p{font-size:.92rem;color:var(--muted)}
+
+/* ---------- Orçamento ---------- */
+.quote-wrap{display:grid;grid-template-columns:1.4fr .9fr;gap:34px;margin-top:50px;align-items:start}
+.q-cat{font-weight:800;font-size:1rem;margin:6px 0 14px;color:var(--black)}
+.q-cat:not(:first-child){margin-top:30px}
+.q-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+.q-item{position:relative;cursor:pointer}
+.q-item input{position:absolute;opacity:0;pointer-events:none}
+.q-item .box{display:flex;align-items:center;gap:12px;padding:15px 16px;border:2px solid #e6e6e6;border-radius:14px;font-weight:600;font-size:.93rem;transition:.2s;background:#fff;user-select:none}
+.q-item .box .check{width:22px;height:22px;border-radius:7px;border:2px solid #ccc;flex-shrink:0;display:grid;place-items:center;transition:.2s}
+.q-item .box .check svg{width:14px;height:14px;stroke:#fff;stroke-width:3.5;fill:none;opacity:0}
+.q-item:hover .box{border-color:#f3a5aa}
+.q-item input:checked + .box{border-color:var(--red);background:rgba(227,6,19,.05);color:var(--red)}
+.q-item input:checked + .box .check{background:var(--red);border-color:var(--red)}
+.q-item input:checked + .box .check svg{opacity:1}
+.q-item input:focus-visible + .box{outline:3px solid rgba(227,6,19,.4)}
+.q-form{background:var(--black);color:#fff;border-radius:24px;padding:32px;position:sticky;top:100px}
+.q-form h3{font-size:1.35rem;font-weight:800;margin-bottom:4px}
+.q-form > p{color:#aaa;font-size:.9rem;margin-bottom:22px}
+.field{margin-bottom:14px}
+.field label{display:block;font-size:.82rem;font-weight:600;margin-bottom:6px;color:#ddd}
+.field input,.field textarea,.field select{width:100%;padding:13px 15px;border-radius:12px;border:1px solid #333;background:#1d1d1d;color:#fff;font-family:inherit;font-size:.95rem}
+.field input:focus,.field textarea:focus,.field select:focus{outline:none;border-color:var(--red)}
+.field textarea{resize:vertical;min-height:80px}
+.selected{background:#1d1d1d;border-radius:12px;padding:14px;margin:18px 0;min-height:56px}
+.selected .lbl{font-size:.8rem;color:#aaa;margin-bottom:8px;display:flex;justify-content:space-between}
+.selected .lbl b{color:var(--red);font-size:.9rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{background:var(--red);font-size:.78rem;padding:5px 11px;border-radius:50px;font-weight:600;display:flex;gap:6px;align-items:center}
+.chip button{background:none;border:none;color:#fff;cursor:pointer;font-size:.95rem;line-height:1}
+.empty{font-size:.85rem;color:#777}
+.q-form .btn{width:100%;justify-content:center;background:#25D366;color:#fff;box-shadow:0 10px 25px rgba(37,211,102,.3)}
+.q-form .btn:hover{background:#1ebe5b;transform:translateY(-2px)}
+.q-form .btn:disabled{background:#444;box-shadow:none;cursor:not-allowed;transform:none}
+.err{color:#ff6b6b;font-size:.82rem;margin-top:10px;min-height:1em;text-align:center}
+.preview-toggle{background:none;border:none;color:#aaa;font-family:inherit;font-size:.82rem;cursor:pointer;margin-top:12px;width:100%;text-decoration:underline}
+.preview{display:none;white-space:pre-wrap;background:#0b0b0b;border:1px dashed #333;border-radius:12px;padding:14px;font-size:.82rem;color:#ccc;margin-top:10px;max-height:240px;overflow:auto}
+.preview.show{display:block}
+
+/* ---------- Diferenciais ---------- */
+.why-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:50px}
+.why{text-align:center;padding:30px 20px;border-radius:var(--radius);border:1px solid #eee}
+.why .num{font-size:2.4rem;font-weight:900;color:var(--red);line-height:1}
+.why h4{font-weight:700;margin:10px 0 6px}
+.why p{font-size:.9rem;color:var(--muted)}
+
+/* ---------- CTA ---------- */
+.cta{background:var(--red);color:#fff;text-align:center;position:relative;overflow:hidden}
+.cta::before,.cta::after{content:"";position:absolute;border-radius:50%;border:50px solid rgba(255,255,255,.08)}
+.cta::before{width:400px;height:400px;left:-150px;top:-150px}
+.cta::after{width:300px;height:300px;right:-100px;bottom:-140px}
+.cta h2{font-size:clamp(1.9rem,4.5vw,3rem);font-weight:900;margin-bottom:12px;position:relative}
+.cta p{opacity:.9;margin-bottom:30px;position:relative}
+.cta .btn{background:#fff;color:var(--red);position:relative}
+.cta .btn:hover{transform:translateY(-2px)}
+
+/* ---------- Contato ---------- */
+.contact-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:46px}
+.c-card{background:var(--red);color:#fff;border-radius:var(--radius);padding:28px 18px;text-align:center;transition:.3s;display:flex;flex-direction:column;align-items:center;gap:12px}
+.c-card:hover{background:var(--black);transform:translateY(-5px)}
+.c-card svg{width:46px;height:46px}
+.c-card strong{font-size:1rem}
+.c-card span{font-size:.8rem;opacity:.85;word-break:break-word}
+
+/* ---------- Footer ---------- */
+footer{background:var(--black);color:#bbb;padding:50px 0 30px}
+.foot{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px}
+footer .logo-mark{color:#fff}footer .logo small{color:#fff}
+footer p{font-size:.85rem}
+
+/* ---------- WhatsApp flutuante ---------- */
+.wa-float{position:fixed;right:22px;bottom:22px;width:62px;height:62px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 10px 30px rgba(0,0,0,.25);z-index:99;animation:pulse 2s infinite}
+.wa-float svg{width:34px;height:34px;fill:#fff}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(37,211,102,.6)}70%{box-shadow:0 0 0 16px rgba(37,211,102,0)}100%{box-shadow:0 0 0 0 rgba(37,211,102,0)}}
+
+/* reveal */
+.reveal{opacity:0;transform:translateY(30px);transition:.7s ease}
+.reveal.in{opacity:1;transform:none}
+
+/* ---------- Responsivo ---------- */
+@media(max-width:980px){
+  .hero-grid,.quote-wrap{grid-template-columns:1fr}
+  .q-form{position:static}
+  .why-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-grid{grid-template-columns:repeat(3,1fr)}
+  .hero::after{width:340px;height:340px;border-width:45px;right:-140px;top:-120px}
+}
+@media(max-width:760px){
+  section{padding:70px 0}
+  .nav ul,.nav .btn{display:none}
+  .menu-toggle{display:block}
+  .nav ul.open{display:flex;flex-direction:column;position:absolute;top:74px;left:0;right:0;background:#fff;padding:20px 6%;gap:18px;border-bottom:1px solid #eee}
+  .hero{padding-top:120px}
+  .hero::after{display:none}
+  .hero-stats{gap:24px}
+  .contact-grid{grid-template-columns:repeat(2,1fr)}
+  .contact-grid .c-card:first-child{grid-column:span 2}
+  .why-grid{grid-template-columns:1fr}
+  .q-grid{grid-template-columns:1fr 1fr}
+  .q-item .box{font-size:.85rem;padding:13px 12px}
+}
+@media(max-width:400px){.q-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="container nav">
+    <a href="#inicio" class="logo" aria-label="Criativa Agência Digital">
+      <div>
+        <div class="logo-mark">C<b>r</b>iativa</div>
+        <small>AGÊNCIA DIGITAL</small>
+      </div>
+    </a>
+    <ul id="menu">
+      <li><a href="#servicos">Serviços</a></li>
+      <li><a href="#orcamento">Orçamento</a></li>
+      <li><a href="#diferenciais">Por que nós</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+    <a href="#orcamento" class="btn btn-red">Pedir orçamento</a>
+    <button class="menu-toggle" aria-label="Abrir menu" onclick="document.getElementById('menu').classList.toggle('open')"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="inicio">
+  <div class="container hero-grid">
+    <div class="reveal">
+      <span class="tag">Agência de Marketing</span>
+      <h1>Decole seu<br>negócio <span>hoje!</span></h1>
+      <p>Do digital ao gráfico: estratégia, criatividade e execução em um só lugar para fazer sua marca ser vista, lembrada e escolhida.</p>
+      <div class="hero-btns">
+        <a href="#orcamento" class="btn btn-red">Montar meu orçamento
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg></a>
+        <a href="#servicos" class="btn btn-outline">Ver serviços</a>
+      </div>
+      <div class="hero-stats">
+        <div><strong>15+</strong><span>serviços</span></div>
+        <div><strong>Digital</strong><span>e gráfico</span></div>
+        <div><strong>100%</strong><span>personalizado</span></div>
+      </div>
+    </div>
+    <div class="hero-card reveal">
+      <svg class="rocket" viewBox="0 0 64 64" fill="none">
+        <path d="M32 4c10 8 14 20 12 34H20C18 24 22 12 32 4z" fill="#fff"/>
+        <circle cx="32" cy="24" r="5" fill="#E30613"/>
+        <path d="M20 30l-8 10 8 2zM44 30l8 10-8 2z" fill="#fff" opacity=".85"/>
+        <path d="M26 42h12l-2 8h-8z" fill="#fff" opacity=".7"/>
+        <path d="M29 50h6l-3 10z" fill="#FFD24D"/>
+      </svg>
+      <h3>Sua marca pronta para decolar 🚀</h3>
+      <p>Soluções completas para empresas que querem crescer.</p>
+      <ul>
+        <li>Mais alcance nas redes</li>
+        <li>Mais clientes com tráfego pago</li>
+        <li>Identidade visual marcante</li>
+        <li>Material gráfico de qualidade</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SERVIÇOS ================= -->
+<section class="services" id="servicos">
+  <div class="container">
+    <div class="center reveal">
+      <span class="tag">O que fazemos</span>
+      <h2 class="title">Nossos <span>serviços</span></h2>
+      <p class="subtitle">Tudo o que sua empresa precisa para se destacar, no online e no offline.</p>
+    </div>
+
+    <div class="svc-group reveal">
+      <h3>Serviços Digitais</h3>
+      <div class="svc-grid" id="svc-digital"></div>
+    </div>
+    <div class="svc-group reveal">
+      <h3>Serviços Gráficos</h3>
+      <div class="svc-grid" id="svc-grafico"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ORÇAMENTO ================= -->
+<section id="orcamento">
+  <div class="container">
+    <div class="center reveal">
+      <span class="tag">Orçamento rápido</span>
+      <h2 class="title">Monte seu <span>orçamento</span></h2>
+      <p class="subtitle">Selecione os serviços que você precisa, preencha seus dados e envie direto para o nosso WhatsApp com a mensagem pronta.</p>
+    </div>
+
+    <div class="quote-wrap">
+      <div class="reveal">
+        <div class="q-cat">📱 Serviços Digitais</div>
+        <div class="q-grid" id="q-digital"></div>
+        <div class="q-cat">🖨️ Serviços Gráficos</div>
+        <div class="q-grid" id="q-grafico"></div>
+      </div>
+
+      <form class="q-form reveal" id="quoteForm" novalidate>
+        <h3>Seus dados</h3>
+        <p>Leva menos de 1 minuto.</p>
+        <div class="field">
+          <label for="nome">Seu nome *</label>
+          <input id="nome" type="text" placeholder="Ex.: Maria Silva" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="empresa">Empresa / negócio</label>
+          <input id="empresa" type="text" placeholder="Ex.: Loja da Maria">
+        </div>
+        <div class="field">
+          <label for="cidade">Cidade</label>
+          <input id="cidade" type="text" placeholder="Ex.: Sua cidade">
+        </div>
+        <div class="field">
+          <label for="prazo">Prazo desejado</label>
+          <select id="prazo">
+            <option value="">Sem pressa / a combinar</option>
+            <option>Urgente (até 1 semana)</option>
+            <option>Em até 15 dias</option>
+            <option>Em até 30 dias</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="obs">Detalhes do pedido</label>
+          <textarea id="obs" placeholder="Ex.: 500 panfletos A5, 20 uniformes tamanho M/G, gestão de 2 redes sociais..."></textarea>
+        </div>
+
+        <div class="selected">
+          <div class="lbl">Serviços selecionados <b id="count">0</b></div>
+          <div class="chips" id="chips"><span class="empty">Nenhum serviço selecionado ainda.</span></div>
+        </div>
+
+        <button type="submit" class="btn" id="sendBtn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.4z"/></svg>
+          Enviar pedido no WhatsApp
+        </button>
+        <div class="err" id="err"></div>
+        <button type="button" class="preview-toggle" id="pvToggle">Ver mensagem que será enviada</button>
+        <div class="preview" id="preview"></div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DIFERENCIAIS ================= -->
+<section id="diferenciais" style="padding-top:20px">
+  <div class="container">
+    <div class="center reveal">
+      <span class="tag">Por que a Criativa</span>
+      <h2 class="title">Uma agência, <span>tudo resolvido</span></h2>
+    </div>
+    <div class="why-grid">
+      <div class="why reveal"><div class="num">01</div><h4>Tudo em um lugar</h4><p>Do post no Instagram ao uniforme da equipe, sem precisar de vários fornecedores.</p></div>
+      <div class="why reveal"><div class="num">02</div><h4>Foco em resultado</h4><p>Estratégias pensadas para trazer clientes e vendas de verdade.</p></div>
+      <div class="why reveal"><div class="num">03</div><h4>Atendimento próximo</h4><p>Fale direto com a gente pelo WhatsApp, rápido e sem burocracia.</p></div>
+      <div class="why reveal"><div class="num">04</div><h4>Criatividade</h4><p>Peças com identidade, que fazem sua marca ser lembrada.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="cta">
+  <div class="container">
+    <h2>Pronto para decolar? 🚀</h2>
+    <p>Fale com a Criativa Agência e tire seu projeto do papel.</p>
+    <a href="#orcamento" class="btn">Montar meu orçamento agora</a>
+  </div>
+</section>
+
+<!-- ================= CONTATO ================= -->
+<section id="contato">
+  <div class="container">
+    <div class="center reveal">
+      <span class="tag">Nossas redes</span>
+      <h2 class="title">Fale com a <span>Criativa Agência!</span></h2>
+      <p class="subtitle">Toque nos ícones e escolha o melhor canal.</p>
+    </div>
+    <div class="contact-grid reveal">
+      <a class="c-card" id="lnk-wa" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="#fff"><use href="#i-wa"/></svg>
+        <strong>WhatsApp</strong><span id="txt-wa"></span>
+      </a>
+      <a class="c-card" id="lnk-ig" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/></svg>
+        <strong>Instagram</strong><span id="txt-ig"></span>
+      </a>
+      <a class="c-card" id="lnk-site" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
+        <strong>Site</strong><span id="txt-site"></span>
+      </a>
+      <a class="c-card" id="lnk-map" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+        <strong>Endereço</strong><span id="txt-map"></span>
+      </a>
+      <a class="c-card" id="lnk-mail">
+        <svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="3"/><path d="M2 7l10 7 10-7"/></svg>
+        <strong>E-mail</strong><span id="txt-mail"></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="container foot">
+    <div class="logo"><div><div class="logo-mark">C<b>r</b>iativa</div><small>AGÊNCIA DIGITAL</small></div></div>
+    <p>© <span id="year"></span> Criativa Agência Digital. Todos os direitos reservados.</p>
+  </div>
+</footer>
+
+<a class="wa-float" id="waFloat" target="_blank" rel="noopener" aria-label="Fale no WhatsApp">
+  <svg viewBox="0 0 24 24"><use href="#i-wa"/></svg>
+</a>
+
+<!-- ícone WhatsApp reutilizável -->
+<svg width="0" height="0" style="position:absolute">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.2-.5-2.4-1.5-.9-.8-1.5-1.8-1.6-2.1-.2-.3 0-.5.1-.6l.4-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5.7.3 1.3.5 1.7.6.7.2 1.4.2 1.9.1.6-.1 1.8-.7 2-1.4.2-.7.2-1.3.2-1.4-.1-.2-.3-.3-.6-.4zM12 21.8c-1.8 0-3.5-.5-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4C2.7 15.6 2.2 13.8 2.2 12 2.2 6.6 6.6 2.2 12 2.2c2.6 0 5.1 1 6.9 2.9 1.8 1.8 2.9 4.3 2.9 6.9 0 5.4-4.4 9.8-9.8 9.8zM20.5 3.5C18.2 1.2 15.2 0 12 0 5.4 0 0 5.4 0 12c0 2.1.6 4.2 1.6 6L0 24l6.2-1.6c1.8 1 3.8 1.5 5.8 1.5 6.6 0 12-5.4 12-12 0-3.2-1.2-6.2-3.5-8.4z"/></symbol>
+</svg>
+
+<script>
+/* =========================================================
+   ⚙️ CONFIG — EDITE AQUI OS DADOS DA AGÊNCIA
+   whatsapp: só números, com 55 + DDD + número (ex.: 5511999998888)
+   ========================================================= */
+const CONFIG = {
+  whatsapp:   "5500000000000",
+  whatsappTxt:"(00) 00000-0000",
+  instagram:  "https://instagram.com/criativaagencia",
+  instagramTxt:"@criativaagencia",
+  site:       "https://criativaagenciaoficial.my.canva.site",
+  siteTxt:    "criativaagencia",
+  endereco:   "Rua Exemplo, 123 - Centro, Cidade - UF",
+  email:      "contato@criativaagencia.com.br"
+};
+
+/* Serviços (aparecem na seção Serviços e no Orçamento) */
+const SERVICOS = {
+  digital: [
+    {n:"Tráfego Pago", d:"Anúncios no Instagram, Facebook e Google para atrair clientes certos.", i:'<path d="M3 17l6-6 4 4 8-8"/><path d="M14 7h7v7"/>'},
+    {n:"Design", d:"Identidade visual, logotipos e artes que valorizam sua marca.", i:'<path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18z"/><circle cx="11" cy="11" r="2"/>'},
+    {n:"Gestão de Redes Sociais", d:"Planejamento, criação de posts e gerenciamento completo dos perfis.", i:'<rect x="5" y="2" width="14" height="20" rx="3"/><path d="M12 18h.01"/>'},
+    {n:"Sites", d:"Sites e landing pages modernos, rápidos e prontos para vender.", i:'<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>'},
+    {n:"Produção de Vídeos", d:"Reels, vídeos institucionais e conteúdos que engajam.", i:'<rect x="2" y="6" width="14" height="12" rx="2"/><path d="M22 8l-6 4 6 4z"/>'},
+    {n:"Cobertura de Eventos", d:"Registro completo do seu evento em foto e vídeo.", i:'<path d="M8 2v4M16 2v4"/><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M3 10h18"/>'},
+    {n:"Fotografias", d:"Fotos profissionais de produtos, equipe e ambientes.", i:'<path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/>'}
+  ],
+  grafico: [
+    {n:"Cartões NFC", d:"Cartão de visita inteligente: aproxime do celular e compartilhe tudo.", i:'<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M15 9a4 4 0 0 1 0 6M18 7a7 7 0 0 1 0 10"/>'},
+    {n:"Uniformes", d:"Uniformes personalizados com a identidade da sua empresa.", i:'<path d="M20.4 6.6L16 3l-2 2h-4L8 3 3.6 6.6 6 10l2-1v12h8V9l2 1z"/>'},
+    {n:"Panfletos", d:"Panfletos e flyers com design atrativo e impressão de qualidade.", i:'<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 13h8M8 17h5"/>'},
+    {n:"Cartões de Visita", d:"Cartões que causam ótima primeira impressão.", i:'<rect x="2" y="5" width="20" height="14" rx="2"/><circle cx="8" cy="12" r="2"/><path d="M13 10h5M13 14h4"/>'},
+    {n:"Banners", d:"Banners e lonas para fachadas, eventos e pontos de venda.", i:'<path d="M4 3h16v14l-8-3-8 3z"/><path d="M12 14v7"/>'},
+    {n:"Troféus", d:"Troféus personalizados para premiações e competições.", i:'<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 5h3v2a3 3 0 0 1-3 3M7 5H4v2a3 3 0 0 0 3 3"/>'},
+    {n:"Medalhas", d:"Medalhas personalizadas para eventos e campeonatos.", i:'<circle cx="12" cy="15" r="6"/><path d="M8.5 10.5L5 2h4l3 6 3-6h4l-3.5 8.5"/>'}
+  ]
+};
+
+/* ---------- Render serviços ---------- */
+const svgIco = p => `<svg viewBox="0 0 24 24">${p}</svg>`;
+const checkSvg = '<svg viewBox="0 0 24 24"><path d="M5 12l5 5L20 7"/></svg>';
+["digital","grafico"].forEach(k=>{
+  document.getElementById("svc-"+k).innerHTML = SERVICOS[k].map(s=>
+    `<div class="svc"><div class="ico">${svgIco(s.i)}</div><h4>${s.n}</h4><p>${s.d}</p></div>`).join("");
+  document.getElementById("q-"+k).innerHTML = SERVICOS[k].map(s=>
+    `<label class="q-item"><input type="checkbox" value="${s.n}" data-cat="${k}"><span class="box"><span class="check">${checkSvg}</span>${s.n}</span></label>`).join("");
+});
+
+/* ---------- Links de contato ---------- */
+const waBase = "https://wa.me/" + CONFIG.whatsapp;
+const waHello = waBase + "?text=" + encodeURIComponent("Olá, Criativa Agência! Vim pelo site e gostaria de mais informações. 🚀");
+const setLink=(id,href,txt)=>{const a=document.getElementById("lnk-"+id);a.href=href;document.getElementById("txt-"+id).textContent=txt;};
+setLink("wa",waHello,CONFIG.whatsappTxt);
+setLink("ig",CONFIG.instagram,CONFIG.instagramTxt);
+setLink("site",CONFIG.site,CONFIG.siteTxt);
+setLink("map","https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(CONFIG.endereco),CONFIG.endereco);
+setLink("mail","mailto:"+CONFIG.email,CONFIG.email);
+document.getElementById("waFloat").href = waHello;
+document.getElementById("year").textContent = new Date().getFullYear();
+
+/* ---------- Orçamento ---------- */
+const $ = id => document.getElementById(id);
+const boxes = [...document.querySelectorAll('.q-item input')];
+
+function selected(){ return boxes.filter(b=>b.checked); }
+
+function buildMessage(){
+  const sel = selected();
+  const dig = sel.filter(b=>b.dataset.cat==="digital").map(b=>b.value);
+  const gra = sel.filter(b=>b.dataset.cat==="grafico").map(b=>b.value);
+  const nome=$("nome").value.trim(), emp=$("empresa").value.trim(), cid=$("cidade").value.trim(),
+        prazo=$("prazo").value, obs=$("obs").value.trim();
+
+  let m = `Olá, Criativa Agência! 🚀\nVim pelo site e gostaria de um *orçamento*.\n\n`;
+  m += `👤 *Nome:* ${nome || "-"}\n`;
+  if(emp) m += `🏢 *Empresa:* ${emp}\n`;
+  if(cid) m += `📍 *Cidade:* ${cid}\n`;
+  if(dig.length) m += `\n📱 *Serviços Digitais:*\n${dig.map(s=>"• "+s).join("\n")}\n`;
+  if(gra.length) m += `\n🖨️ *Serviços Gráficos:*\n${gra.map(s=>"• "+s).join("\n")}\n`;
+  m += `\n⏰ *Prazo:* ${prazo || "A combinar"}\n`;
+  if(obs) m += `\n📝 *Detalhes:*\n${obs}\n`;
+  m += `\nAguardo o retorno. Obrigado(a)!`;
+  return m;
+}
+
+function refresh(){
+  const sel = selected();
+  $("count").textContent = sel.length;
+  $("chips").innerHTML = sel.length
+    ? sel.map(b=>`<span class="chip">${b.value}<button type="button" aria-label="Remover ${b.value}" data-v="${b.value}">×</button></span>`).join("")
+    : '<span class="empty">Nenhum serviço selecionado ainda.</span>';
+  $("preview").textContent = buildMessage();
+  if(sel.length) $("err").textContent="";
+}
+boxes.forEach(b=>b.addEventListener("change",refresh));
+["nome","empresa","cidade","prazo","obs"].forEach(id=>$(id).addEventListener("input",refresh));
+$("chips").addEventListener("click",e=>{
+  const v=e.target.dataset.v; if(!v) return;
+  boxes.find(b=>b.value===v).checked=false; refresh();
+});
+$("pvToggle").addEventListener("click",()=>$("preview").classList.toggle("show"));
+
+$("quoteForm").addEventListener("submit",e=>{
+  e.preventDefault();
+  if(!selected().length){ $("err").textContent="Selecione pelo menos um serviço."; return; }
+  if(!$("nome").value.trim()){ $("err").textContent="Informe seu nome."; $("nome").focus(); return; }
+  $("err").textContent="";
+  window.open(waBase + "?text=" + encodeURIComponent(buildMessage()), "_blank");
+});
+refresh();
+
+/* ---------- Animação ao rolar ---------- */
+const io = new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}}),{threshold:.12});
+document.querySelectorAll(".reveal").forEach(el=>io.observe(el));
+document.querySelectorAll('#menu a').forEach(a=>a.addEventListener('click',()=>$("menu").classList.remove('open')));
+</script>
+</body>
+</html>
